@@ -48,6 +48,23 @@ ClickHouse + Kraken WS + CoinDCX REST ──► api (axum) ──► REST / WS /
   background tick broadcaster (ClickHouse → cache + WebSocket), Kraken WS v2
   ingestion, and CoinDCX INR polling.
 
+## Benchmarks
+
+Measured against the original Python/Spark stack on the same host and workload
+(see [`benchmarks/README.md`](benchmarks/README.md) for methodology and raw
+results):
+
+| Area | Python | Rust | Gain |
+| --- | ---: | ---: | ---: |
+| Consumer steady probe latency (median) | 1.57 s | 0.41 s | ~3.8× lower |
+| Consumer RAM | 1,050 MiB | 6.6 MiB | ~160× less |
+| API throughput (14 endpoints) | 6–1,864 RPS | 81–6,279 RPS | 3.4–13× higher |
+| API median latency | 7.9–2,475 ms | 1.4–186 ms | 3.5–13× lower |
+| Anomaly detector CPU | 16.2% | 0.9% | ~18× less |
+
+The full study, harness scripts, and raw JSON outputs live in
+[`benchmarks/`](benchmarks/).
+
 ## Quick start — Docker (recommended)
 
 Requirements: Docker with Compose v2. Run from this workspace root (the repo

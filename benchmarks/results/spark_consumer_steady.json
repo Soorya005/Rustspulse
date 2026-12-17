@@ -1,0 +1,1 @@
+{"produced": 2005, "started_epoch": 1797444059.162199, "ended_epoch": 1797444070.683479, "produce_sec": 11.521, "produce_rate": 174.0, "markers_sent": 5, "markers_seen": 5, "marker_latency_sec": [1.5728, 1.3818, 1.5938, 1.3439, 1.6236], "errors": []}

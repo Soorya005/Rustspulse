@@ -1,0 +1,47 @@
+{
+  "baseline": 2036,
+  "end_count": 32036,
+  "processed": 30000,
+  "target": 30000,
+  "reached_target": true,
+  "loadgen": {
+    "produced": 30000,
+    "started_epoch": 1797444145.818464,
+    "ended_epoch": 1797444148.075139,
+    "produce_sec": 2.257,
+    "produce_rate": 13293.9,
+    "markers_sent": 0,
+    "markers_seen": 0,
+    "marker_latency_sec": [],
+    "errors": []
+  },
+  "time_to_all_visible_sec": 2.967,
+  "sustained_rate_per_sec": 10111.4,
+  "drain_after_flush_sec": 0.71,
+  "timeline": [
+    [
+      1.1,
+      7036
+    ],
+    [
+      1.57,
+      13166
+    ],
+    [
+      1.88,
+      18166
+    ],
+    [
+      2.34,
+      23166
+    ],
+    [
+      2.65,
+      27133
+    ],
+    [
+      3.59,
+      32036
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "python": {
+    "window_seconds": 20,
+    "messages": 536,
+    "messages_per_sec": 26.8,
+    "cpu_avg_pct": 3.9,
+    "cpu_max_pct": 6.2,
+    "mem_avg_mib": 22.3,
+    "mem_max_mib": 22.7
+  },
+  "rust": {
+    "window_seconds": 20,
+    "messages": 517,
+    "messages_per_sec": 25.9,
+    "cpu_avg_pct": 0.6,
+    "cpu_max_pct": 1.0,
+    "mem_avg_mib": 1.9,
+    "mem_max_mib": 2.1
+  },
+  "note": "Rates are limited by the live Coinbase trade feed; both producers kept up. Message counts are Kafka offset deltas over the 20s window (plus final flush)."
+}

@@ -1,0 +1,22 @@
+{
+  "workload": {
+    "messages": 6059,
+    "seconds": 19.998,
+    "rate_per_sec": 303.0,
+    "spike": "every 100 ticks, +5% price move followed by reversion"
+  },
+  "python": {
+    "alerts": 119,
+    "cpu_avg_pct": 16.2,
+    "cpu_max_pct": 24.7,
+    "mem_avg_mib": 24.9,
+    "mem_max_mib": 25.1
+  },
+  "rust": {
+    "alerts": 119,
+    "cpu_avg_pct": 0.9,
+    "cpu_max_pct": 1.4,
+    "mem_avg_mib": 1.6,
+    "mem_max_mib": 1.9
+  }
+}
